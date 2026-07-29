@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Type Master Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+<div class="circle circle3"></div>
+
+</div>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-keyboard"></i>
+TYPE MASTER
+</h1>
+
+<p>
+Тренажёр профессиональной скорости печати
+</p>
+
+</header>
+
+<div class="stats">
+
+<div class="card">
+
+<span class="icon">
+<i class="fa-solid fa-stopwatch"></i>
+</span>
+
+<h3 id="timer">
+60
+</h3>
+
+<p>Секунд</p>
+
+</div>
+
+<div class="card">
+
+<span class="icon">
+<i class="fa-solid fa-gauge-high"></i>
+</span>
+
+<h3 id="wpm">
+0
+</h3>
+
+<p>WPM</p>
+
+</div>
+
+<div class="card">
+
+<span class="icon">
+<i class="fa-solid fa-xmark"></i>
+</span>
+
+<h3 id="errors">
+0
+</h3>
+
+<p>Ошибок</p>
+
+</div>
+
+<div class="card">
+
+<span class="icon">
+<i class="fa-solid fa-check"></i>
+</span>
+
+<h3 id="accuracy">
+100%
+</h3>
+
+<p>Точность</p>
+
+</div>
+
+</div>
+
+<div class="typing-box">
+
+<div id="quote"></div>
+
+<textarea
+id="input"
+placeholder="Начните печатать..."
+spellcheck="false"
+autocomplete="off">
+</textarea>
+
+</div>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<div class="buttons">
+
+<button id="startBtn">
+
+<i class="fa-solid fa-play"></i>
+
+Начать
+
+</button>
+
+<button id="restartBtn">
+
+<i class="fa-solid fa-rotate-right"></i>
+
+Заново
+
+</button>
+
+<button id="newTextBtn">
+
+<i class="fa-solid fa-file-lines"></i>
+
+Новый текст
+
+</button>
+
+</div>
+
+<div class="result">
+
+<h2>
+
+<i class="fa-solid fa-trophy"></i>
+
+Результат
+
+</h2>
+
+<div class="result-grid">
+
+<div>
+
+<h3 id="finalWpm">
+
+0
+
+</h3>
+
+<p>WPM</p>
+
+</div>
+
+<div>
+
+<h3 id="finalAccuracy">
+
+100%
+
+</h3>
+
+<p>Точность</p>
+
+</div>
+
+<div>
+
+<h3 id="finalErrors">
+
+0
+
+</h3>
+
+<p>Ошибок</p>
+
+</div>
+
+<div>
+
+<h3 id="typedLetters">
+
+0
+
+</h3>
+
+<p>Букв</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
